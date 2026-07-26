@@ -1,10 +1,10 @@
 ---
 title: aws-iot-ggv2-202608
 tags:
-  - 'aws'
+  - AWS
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-07-26T22:17:57+09:00'
+id: 1018cb920edb864c83b7
 organization_url_name: null
 slide: false
 ignorePublish: false
