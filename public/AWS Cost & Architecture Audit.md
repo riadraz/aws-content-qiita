@@ -2,8 +2,8 @@
 title: AWS Cost & Architecture Audit
 tags:
   - aws
-  - architecture cost
-  - architecture audit              
+  - 'architecture cost'
+  - 'architecture audit'
 
 private: false
 updated_at: ''
