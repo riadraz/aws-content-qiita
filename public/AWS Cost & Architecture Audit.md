@@ -1,13 +1,12 @@
 ---
 title: AWS Cost & Architecture Audit
 tags:
-  - aws
+  - AWS
   - architectureCost
   - architectureAudit
-
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-13T01:22:23+09:00'
+id: 7e351ea180d160130d12
 organization_url_name: null
 slide: false
 ignorePublish: false
