@@ -1,13 +1,13 @@
 ---
 title: Aws Architecture Cost & Audit P2 JA
 tags:
-  - aws
-  - architecture
+  - AWS
+  - アーキテクチャ
   - cost
   - audit
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-15T22:08:48+09:00'
+id: 766e9d740289c2add25a
 organization_url_name: null
 slide: false
 ignorePublish: false
