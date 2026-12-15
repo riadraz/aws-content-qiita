@@ -3,7 +3,8 @@ title: Aws Architecture Cost & Audit P2 JA
 tags:
   - aws
   - architecture
-  - 'cost & audit'
+  - cost
+  - audit
 private: false
 updated_at: ''
 id: null
